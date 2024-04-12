@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wochenbericht KW38 2023, Colin Piguet, Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/prism.css">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+  <meta name="msapplication-TileImage" content="favicon.png">
+</head>
+
+<body>
+
+  <!-- - - - - - - - - - - - Kopfzeile Start - - - - - - - - - - - -->
+  <header class="fade-in-up">
+
+    <!-- Logo Start -->
+    <a href="index.html">
+      <div class="logo">
+        <img src="images/Piquet_Colin_quadrat.jpg">
+      </div>
+    </a>
+    <!-- Logo Ende -->
+
+    <!-- Text Start -->
+    <div class="titel">
+      <h1>Wochenbericht KW38 2023</h1>
+      Colin Piguet<br>
+      Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+    </div>
+    <!-- Text Ende -->
+
+    <!-- Navigation Start -->
+    <nav>
+      <div class="arrow"><a href="kw_37_2023.html" title="Back"><img src="images/arrow_back.png"></a></div>
+      <div class="overview"><a href="index.html" title="Overview"><img src="images/hamburger.png"></a></div>
+      <div class="arrow"><a href="kw_39_2023.html" title="Next"><img src="images/arrow_next.png"></a></div>
+    </nav>
+    <!-- Navigation Ende -->
+
+  </header>
+  <!-- - - - - - - - - - - - Kopfzeile Ende - - - - - - - - - - - -->
+
+  <!-- - - - - - - - - - - - Inhalt Start - - - - - - - - - - - -->
+  <main>
+    <!-- - - - - - - - - - - - Erste Spalte Start - - - - - - - - - - - -->
+    <section class="fade-in-up">
+
+      <!-- Beitrag Wochenbericht Start -->
+      <article class="fade-in-up">
+        <h2>PHP Grundlagen</h2>
+        <img src="images/php.jpg">
+        <legend>
+        </legend>
+        <h4>PHP ist eine quelloffene Skriptsprache, die vorwiegend für Websites verwendet wird und in ein HTML-Dokument 
+          eingefügt werden kann. Die Vorteile von PHP sind seine Flexibilität und die hohe Kompatibilität mit anderen 
+          Datenbanken. Darüber hinaus gilt PHP als leicht erlernbar.</h4>
+        <h3>Datentypen</h3>
+        <p>Datentypen dienen dazu dem Computer die Art und Weise vorzugeben, mit dem die Verarbeitung der Daten stattfinden 
+          kann. Aber auch der Speicherbedarf einer Applikation kann durch geschickte Wahl der Datentypen optimiert werden.</p>
+
+        <h4>Besipiele von Datentypen</h4>
+        <ul>
+          <li>Integer: Ganzezahlen (1,2,3..)
+          <li>Float: Fliesskommazahlen (0.3333,2.6666...) </li>
+          <li>String: Aneinanderkettung von beliebigen Zeichen (lafbkdj$ö$üdöadfnadd) </li>
+          <li>Boolean: Enthält lediglich zwei Zustände, wahr und unwahr.</li>
+        </ul>
+        <h3>Variablen</h3>
+        <p>Variablen werden dazu benutzt um in Programmen Computerspeicher für Menschen lesbar adressieren zu können. Mittels Variabeln 
+          können verschieden Typen von Daten in den Speicher des Computers geschrieben, aus dem Speicher gelesen werden.</p>
+        <p>Variablen in einem Programm sollten so benannt werden, damit im Programmcode für den Entwickler ersichtlich ist, welche Daten 
+          sich in einer Variable ungefähr befinden.</p>
+
+        <p>In etwas strikteren Programmiersprachen müssen Variablen vor deren Verwendung definiert werden. Dies wird Deklaration genannt. Zum Zeitpunkt der Deklaration von Variablen
+           müssen Sie sich bereits im Klaren sein, wozu die Variable benutzt wird, respektive welche Art von Daten darin gespeichert werden sollen.</p>
+        <p>Einer Variable in PHP wird ein Dollarzeichen vorangestellt:
+
+          $variable </p>
+        <h3>Arrays</h3>
+        <p>Ein Array ist eine statische Datenstruktur, in der Werte gleichen Typs gespeichert werden können. Ein Array gehört zu den statischen Datenstrukturen, das heißt, ihre Größe 
+          ist fest. Sie speichern Informationen des gleichen Typs ab, also zum Beispiel nur int oder nur bool, nicht aber beides gemischt.</p>
+        <img src="images/Array.png">
+        <h3>Foreach</h3>
+        <p>Foreach wird für das Iterieren über Arrays verwendet. Für jedes im Array existierenden Elements führt foreach einmal seinen Anweisungsblock aus. foreach kann Variablen implizit 
+          den Index sowie den Wert des in der aktuellen Iteration gültigen Elements zuweisen. Somit entfällt das Mitführen von separaten Zählern (was bei assoziativen Arrays sowieso nur 
+          beschränkt nützlich ist) sowie das separate Auslesen des Element-Wertes.</p>
+        <h3>Schlaufen</h3>
+        <h4>For</h4>
+        <p>For Schleifen sind Zählschleifen und werden in der Regel dort eingesetzt, wo dem Entwickler bereits beim Schreiben des Programmes die Anzahl der Durchgänge bekannt ist. 
+        <p>Hier ein Beispiel:</p>
+        <img src="images/For Schleife.png">
+        <p>Bei der for Schleife wird die Initialisierung einmalig vor dem ersten Durchgang ausgeführt, der Test vor jedem Durchgang und die Fortsetzung nach jedem Durchgang ausgeführt.</p>
+        <h4>While</h4>
+        <p>Im Gegensatz dazu werden while Schleifen dort verwendet, wo die Anzahl der Durchgänge im Voraus nicht bekannt ist oder sich während eines Durchganges die Ausgangslage verändert.</p>
+        <p>Beispiel</p>
+        <img src="images/While Schleife.png">
+        <p>Das obige Beispiel zeigt der häufigste Verwendungsfall einer while Schleife. Da die Bedingung, welche erfüllt werden muss, vor jeder Iteration geprüft wird, wird diese Variante der while 
+          Schleife kopfgesteuert genannt. Im Gegensatz dazu steht die fussgesteuerte while Schleife, bei welcher die Bedingung erst nach jeder Iteration geprüft wird. Im Code wird diese auch leicht 
+          anders geschrieben, in obigem Beispiel erkennen können.</p>
+        <h3>Fazit</h3>
+        <p>PHP ist nicht nur die Grundlage für die meisten dynamischen Webseiten, es bietet auch eine interessante Möglichkeit, erste Erfahrungen in der Webprogrammierung zu sammeln. Diese ersten Schritte 
+          führen direkt bis zu großen und professionellen Systemen. </p>
+      </article>
+      <!-- Beitrag Wochenbericht Ende -->
+
+    </section>
+
+    <!-- - - - - - - - - - - - Erste Spalte Ende - - - - - - - - - - - -->
+
+
+    <!--- - - - - - - - - - - Zweite Spalte Start - - - - - - - - - - - -->
+    <section class="fade-in-up">
+
+      <!-- Tagesreflexionen Start -->
+      <h2>Tagesreflexionen</h2>
+      <i></i><br><br>
+      <hr>
+      <strong>TBZ, Montag, 18. September 2023</strong><br>
+      Ich und mein Partner haben weiter an unserem Projekt gearbeitet. Wir fingen mit der Dokumentation des Projektes
+      an, aber wir programmierten aber auch weiter. Wir konnten sehr viel erledigen und bearbeiten, was sehr gut ist. Im Modul 162 schauten wir uns
+      an wie wir verschiedene Arten
+      von Diagrammen machen und sie bearbeiten. Ich hatte keine Schwierigkeiten beim Erstellen und beschriften der
+      Tabellen und löste auch alle Aufgaben
+      zu diesem Thema korrekt. Danach konnten wir selber für die Prüfung lernen, welche nächste Woche am Montag, 25.9.23
+      ist. Ich habe angefangen eine kleine
+      Zusammenfassung zu den verschiedenen Themen zu machen. Ich bin aber nicht ganz fertig worden. Ich konnte so schon
+      recht gut für die Prüfung lernen
+      und muss weniger am Wochenende lernen.
+      <hr>
+      <strong>BMZ, Dienstag, 19. September 2023</strong><br>
+      In Chemie beendeten wir noch das Thema, an dem wir gerade dran waren. Ich verstand das meiste. Aber ich verstand manchmal nicht ganz, wie
+      ich manche Dinge vom Periodensystem ablesen kann. In Französisch schreibten wir eine weitere Voci Prüfung, welche wir auch gleich zurückbekamen. Ich
+      hatte eine 5.5, auf welche ich sehr stolz bin. Als nächstes schauten wir uns an, wie man eine Frage bildet und aufbaut. Ich verstand das Prinzip und machte
+      auch bei den Übungen wenige Fehler. Wir machten auch noch ein kleines Leseverstehen als Vorbereitung für die Prüfung nächste Woche. In Wirtschaft und Rechte
+      schreibten wir eine Prüfung. Ich habe allerdings ein nicht so gutes Gefühl bei der Prüfung, weil ich wahrscheinlich zu wenig gelernt habe. Ich hatte auch ein
+      bisschen Stress, da wir nicht viel Zeit hatten. In Geschichte mussten wir wieder viel Lesen und zu diesen Texten Fragen beantworten. Ich fand es nicht so spannend
+      da ich mich einfach nicht für solche Dinge interessiere. Ich verstand aber das meiste und konnte auch vieles beantworten. Im Fach Mathematik hatten wir auch
+      eine Prüfung, in der ich ein gutes Gefühl habe, bin mir aber bei einigen Aufgaben ein wenig unsicher. Nach der Prüfung arbeiteten wir weiter mit Algebra Aufgaben.
+      Ich verstehe die meisten Aufgaben, ich bin mir aber auch hier manchmal nicht so sicher, ob es jetzt richtig ist oder nicht.
+      <hr>
+      <strong>ZLI, Mittwoch, 20. September 2023</strong><br>
+      Wir haben zuerst eine kleine Einführung und Repetition vom letzten mal und vom neuen Thema. Die Repitition war sehr gut 
+      für mich, da ich letzte Woche krank war und nicht alles mitbekommen habe. Wir werden die nächste Zeit mit PHP arbeiten. 
+      Ich verstand die Einführung zu diesem Thema relativ gut und konnte auch die Aufgaben, an denen wir selber arbeiten konnten,
+      sehr gut lösen und bearbeiten. Auch danach, bei den eher anspruchsvollen Aufgaben, habe ich die meisten ohne Probleme gelöst.
+      Ausser bei manchen Aufgaben habe ich nicht verstanden wie man das Zeichen '%' benutzt. Manchmal hatte ich auch Probleme beim
+      Ordner erstellen und benutzen.
+      <hr>
+      <strong>ZLI, Donnerstag, 21. September 2023</strong><br>        
+      Wir haben noch eine kurze Einführung zu verschiedene Themen, wie zum Beispiel was 'arrays' sind und wie man sie benutzt. Danach konnten
+      wir noch an den Aufgaben von gestern arbeiten. Die Aufgaben waren im Thema 'Bedingte Anweisungen und Verzweigungen'. Ich hatte auch hier wenig
+      Probleme, aber ich brauchte aber deutlich länger für diese Aufgaben, da sie aber auch anspruchsvoller waren. Wir haben noch einige Aufgaben 
+      besprochen und angeschaut. Das war manchmal noch hilfreich zu sehen wie eine andere Person diese Aufgabe gelöst hat. Nachher konnten wir 
+      selber wieder an verschiedenen Aufgaben arbeiten. Ich konnte viele Aufgaben selber lösen, aber es gab auch einige, bei dennen ich im Internet 
+      nachschauen musste oder hilfte von jemanden brauchte, der mir dieses Aufgabe erklärt. Und bei der letzten Aufgabe brauchte ich viel Hilfe. Ich 
+      hatte eigentlich die Grundlagen, aber mir fehlten mehrere kleine Details, die ich entweder vergessen habe oder noch nicht kannte. Aber diese Aufgabe 
+      war auch sehr kompliziert und anpsruchsvoll.
+      <hr>
+      <strong>ZLI, Freitag, 22. September 2023</strong><br>
+      Wir hatten zuerst einen kleinen Input, wie man in einem Projekt die den Autor angibt und auch andere Sachen. Ich verstand das meiste und wendete es auch gleich an
+      dem Projekt, an dem wir den ganzen Tag arbeiten konnten, an. Wir mussten einen Taschenrechner mit verschiedenen Bedingungen erstellen. Ich wollte zuerst,
+      dass man eine Rechnung lösen kann und aber auch eine eigene Rechnung erstellen kann. Ich war schon relativ weit, aber es wurde immer komplizierter und es gab immer
+      mehr Fehler. Ich beschloss mich dann nur den normalen Taschenrechner zu erstellen, da dies einfacher war. Ich habe deshalb auch ein bisschen länger gebraucht als andere, 
+      weil ich nochmals von neu angefangen habe. Aber ich finde, dass ich eigentlich gute Idee hatte, die ich aber nicht ganz umsetzen konnte.
+      <hr>
+      <!-- Tagesreflexionen Ende -->
+
+      <!-- Leistungen Start -->
+      <h2>Leistungen</h2>
+      <i>Mit diesen Leistungen bin ich …</i><br><br>
+      <i>… (sehr) zufrieden:</i>
+      <hr>
+      <strong>ZLI:</strong> Ich bin sehr gut mit den Grundlagen von PHP klargekommen und konnte auch viele Aufgaben erfolgreich lösen.
+      <hr>
+      <strong>TBZ:</strong> Ich habe sehr gut verstanden, wie man Diagramme erstellt und sie benutzt, was auch gut für die Prüfung ist.
+      <hr>
+      <strong>BMZ:</strong> Mir ist die Französisch und Mathematik gut gelungen und ich denke, dass ich auch nicht die schlechteste Note haben werde.
+      <hr>
+      <i>… (eher) unzufrieden:</i>
+      <hr>
+      <strong>ZLI:</strong> Ich habe das Zeichen '%' nicht ganz verstanden, wie man ihn anwendet oder benutzt.
+      <hr>
+      <strong>TBZ:</strong> Ich habe nicht die volle Zeit fürs Lernen ,im Modul 162, genutzt. Ich musste mehrmals neu anfangen mit der Zusammenfassung, die ich
+      für die Prüfung machen wollte.
+      <hr>
+      <strong>BMZ:</strong> Ich habe in der Wirtschaft und Rechte Prüfung ein schlechtes Gefühl, und wahrscheinlich auch nicht die beste Note. Ich habe wahrscheinlich zu wenig gelernt,
+      da ich aber auch für zwei andere Prüfungen lernen musste.
+      <hr>
+      <!-- Leistungen Ende -->
+
+      <!-- Ziele Start -->
+      <h2>Ziele</h2>
+      <i>Diese Ziele nehme ich mir für die kommende Woche vor!</i>
+      <hr>
+      <strong>ZLI:</strong> Das Zeichen oder den Operator '%' besser zu verstehen und nochmals anschauen, wie man ihn benutzt.<br>
+      <hr>
+      <strong>TBZ:</strong> Meine Zusammenfassung für die Prüfung im Modul 162 beenden und genug für die Prüfung lernen.<br>
+      <hr>
+      <strong>BMZ:</strong> In Französisch möchte ich Kärtchen machen, um die Konjugation der Verben zu lernen. In Chemie
+      möchte ich aber auch eine Zusammenfassung anhand der Lernziele machen.<br>
+      <!-- Ziele Ende -->
+
+      <!-- Bemerkungen Start -->
+      <h2>Bemerkungen</h2>
+      <i></i>
+      <hr>
+      Diese Woche habe ich keine Bemerkungen.
+      <hr>
+      <!-- Bemerkungen Ende -->
+
+      <!-- Stimmungen Start !!! Bitte entsprechender Radiobutton auf «checked="checked"» setzten !!! -->
+      <h2>Stimmungslage</h2>
+      <hr>
+      <img src="images/icon_happy.png" style="width: 30px; height: 30px; vertical-align: -20px;">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage" checked="checked">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+      <img src="images/icon_sad.png" style="width: 30px; height: 30px; vertical-align: -20px;">
+      <hr>
+      <!-- Stimmungen Ende -->
+
+    </section>
+    <!-- - - - - - - - - - - - Zweite Spalte Ende - - - - - - - - - - - -->
+  </main>
+  <!-- - - - - - - - - - - - Inhalt Ende - - - - - - - - - - - -->
+
+
+  <!-- - - - - - - - - - - - Fusszeile Start - - - - - - - - - - - -->
+  <footer class="fade-in-up">
+    <strong>Wochenbericht KW38 2023</strong><br>
+    Colin Piguet<br>
+    Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+  </footer>
+  <!-- - - - - - - - - - - - Fusszeile Ende - - - - - - - - - - - -->
+
+  <script src="js/fadein.js"></script>
+  <script src="js/prism.js"></script>
+</body>
+
+</html>

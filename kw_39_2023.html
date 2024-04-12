@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wochenbericht KW39 2023, Colin Piguet, Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/prism.css">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+  <meta name="msapplication-TileImage" content="favicon.png">
+</head>
+
+<body>
+
+  <!-- - - - - - - - - - - - Kopfzeile Start - - - - - - - - - - - -->
+  <header class="fade-in-up">
+
+    <!-- Logo Start -->
+    <a href="index.html">
+      <div class="logo">
+        <img src="images/Piquet_Colin_quadrat.jpg">
+      </div>
+    </a>
+    <!-- Logo Ende -->
+
+    <!-- Text Start -->
+    <div class="titel">
+      <h1>Wochenbericht KW39 2023</h1>
+      Colin Piguet<br>
+      Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+    </div>
+    <!-- Text Ende -->
+
+    <!-- Navigation Start -->
+    <nav>
+      <div class="arrow"><a href="kw_38_2023.html" title="Back"><img src="images/arrow_back.png"></a></div>
+      <div class="overview"><a href="index.html" title="Overview"><img src="images/hamburger.png"></a></div>
+      <div class="arrow"><a href="kw_40_2023.html" title="Next"><img src="images/arrow_next.png"></a></div>
+    </nav>
+    <!-- Navigation Ende -->
+
+  </header>
+  <!-- - - - - - - - - - - - Kopfzeile Ende - - - - - - - - - - - -->
+
+  <!-- - - - - - - - - - - - Inhalt Start - - - - - - - - - - - -->
+  <main>
+    <!-- - - - - - - - - - - - Erste Spalte Start - - - - - - - - - - - -->
+    <section class="fade-in-up">
+
+      <!-- Beitrag Wochenbericht Start -->
+      <article class="fade-in-up">
+        <h2>Regex</h2>
+        <img src="images/regex.png">
+        <legend>Beispiel eines Regex
+        </legend>
+        <h4>Regex (Regular Expression) sind eine Art Filterkriterium,
+          mit deren Hilfe man Zeichenketten analysieren und manipulieren kann. Sie sind in einer Vielzahl von
+          Programmiersprachen und Programmen verfügbar.</h4>
+        <h3>Für was braucht man einen Regex?</h3>
+        <p>Ein Regex kann Ihnen den Alltag als Programmierer und Softwareentwickler gleich mehrfach erleichtern. Formate
+          überprüfen: Mit dem regulären Ausdruck wird die Richtigkeit eines Formats oder einer Syntax geprüft. Texte
+          durchsuchen:
+          Hilft bei der Zerlegung von Texten nach bestimmten Regeln. Wie zum Beispiel die Überprüfung einer E-Mail.</p>
+        <h3>Wie wendet man einen Regex an?</h3>
+        <p>Eine RegEx-Anweisung besteht aus der Aneinanderreihung von Zeichen mit einer bestimmten Bedeutung. Wenn Sie
+          in
+          Texten oder einer Zeichenkette nach einem bestimmten Muster suchen, finden Sie dieses durch die richtige
+          Verwendung
+          eines regulären Ausdrucks.</p>
+        <h3>Regex Grundlagen</h3>
+        <h4>[abc]</h4>
+        <p>Mit eckigen Klammern wird eine Zeichenauswahl definiert. Dieses Beispiel würde alle a, b und c's finden.</p>
+        <h4>[a-e] / [0-9]</h4>
+        <p>Ein Bindestrich bedeutet, dass alle Werte zwischen den beiden Gegebenen erkannt werden. Dies funktioniert nur
+          bei den Buchstaben im Alphabet und den Zahlen. </p>
+        <h4>[a-zA-Z0-9]</h4>
+        <p>Innerhalb einer Zeichenauswahl können auch mehrere Gruppen stehen.</p>
+        <h4>[^a]</h4>
+        <p>Mit dem Dächlein negiert man das, was danach kommt. In diesem Beispiel würde es jetzt alle Zeichen ausser das
+          a finden würde.</p>
+        <h4>.</h4>
+        <p>Ein Punkt steht als Stellvertreter für alle möglichen Zeichen.</p>
+        <h4>a? / a+</h4>
+        <p>Ein Zeichen mit einem? Heisst, dass das vorher genannte nicht vorkommen muss, aber unendlich oft vorkommen
+          kann. Das + heisst,
+          dass es mindestens einmal oder mehr vorkommt. </p>
+        <h4>ab{2}</h4>
+        <p>Die davor angegebenen Zeichen müssen GENAU so oft vorkommen wie die Zahl in den geschweiften Klammern mal
+          vorkommen. In diesem Beispiel 2 Mal. </p>
+        <h3>​Verwendung von vordefinierten Zeichenklasse</h3>
+        <h4>\d​</h4>
+        <p>Dieser Ausdruck steht für eine Ziffer (0-9).​</p>
+        <h4>\D​</h4>
+        <p>Dieser Ausdruck steht für ein Zeichen, das keine Ziffer ist. Es entspräche also [^0-9] oder [^\d].​</p>
+        <h4>\w​</h4>
+        <p>Dieser Ausdruck (Word) steht für einen Buchstaben, eine Ziffer oder einen Unterstrich [a-zA-Z0-9_]​</p>
+        <h4>\W​</h4>
+        <p>Dieser Ausdruck entspricht einem Zeichen, das kein Buchstabe, keine Ziffer und kein Unterstrich ist.​</p>
+        <h4>\s​</h4>
+        <p>Dieser Ausdruck steht für Whitespace , also Leerzeichen und Tabs.​</p>
+        <h4>\S​</h4>
+        <p>Dieser Ausdruck steht für alle Zeichen, die kein Whitespace sind, also für [^s].​</p>
+        <h4>[ ]​</h4>
+        <p>Ein Paar eckiger Klammern kennzeichnet eine Zeichenklasse, die immer für ein einziges Zeichen in einem
+          Suchmuster steht.​</p>
+        <h4>( )​</h4>
+        <p>Ein Paar runder Klammern kennzeichnet eine Zeichengruppe, die aus einem oder mehreren Zeichen bestehen und
+          ineinander geschaltet werden können.​</p>
+        <h4>|​</h4>
+        <p>Kennzeichnet zwei oder mehrere Alternativen​</p>
+        <h4>\.​</h4>
+        <p>Der Backslash schütz ein Zeichen vor der Metafunktion. Findet das Zeichen Punkt und nicht ein beliebiges
+          Zeichen wie es die Metafunktion vorsieht..</p>
+        <h4>i​</h4>
+        <p>Es unterscheidet nicht mehr zwischen Gross- und Kleinschreibung.​</p>
+        <h3>Fazit</h3>
+        <p>Regex setzt etwa spezifische Filter ein, so können Texte einfacher nach Keywords durchsucht werden. Eingaben
+          untersuchen, Regex überprüft die Webformulare nach gültigen Eingaben des Benutzers. Einheitliche Sprache, alle
+          Beteiligten arbeiten mit denselben Ausdrücken, was die Kommunikation vereinfacht.</p>
+      </article>
+      <!-- Beitrag Wochenbericht Ende -->
+
+    </section>
+    <!-- - - - - - - - - - - - Erste Spalte Ende - - - - - - - - - - - -->
+
+
+    <!--- - - - - - - - - - - Zweite Spalte Start - - - - - - - - - - - -->
+    <section class="fade-in-up">
+
+      <!-- Tagesreflexionen Start -->
+      <h2>Tagesreflexionen</h2>
+      <i></i><br><br>
+      <hr>
+      <strong>TBZ, Montag, 25. September 2023</strong><br>
+      Wir konnten wieder weiter an unseren Projekten arbeiten. Ich und mein Partner sind dieses Mal sehr weit gekommen.
+      Wir konnten viel mehr als
+      erwartet programmieren, aber auch mit der Dokumentation sind wir sehr weit gekommen. Im Modul 162 hatten wir eine
+      Prüfung. Ich bin nicht so
+      zufrieden mit meiner Leistung, da ich nicht alle Aufgaben lösen konnte und mich allgemein zu wenig auf diese
+      Prüfung vorbereitet habe. Weil
+      ich aber auch mehr Zeit für andere Prüfungen investiert habe.
+      <hr>
+      <strong>BMZ, Dienstag, 26. September 2023</strong><br>
+      Gleich in der ersten Lektion hatten wir eine Chemie Prüfung. Ich bin sehr zufrieden mit meiner Leistung, da ich
+      alles beantworten konnte und
+      auch meistens mit einem guten Gefühl. In Französisch hatten wir auch eine Prüfung, bei welcher ich auch ein eher
+      gutes Gefühl habe. Ich war
+      mir manchmal noch ein bisschen unsicher. Am Nachmittag fingen wir in Wirtschaft und Rechte ein neues Thema an,
+      welches ich relativ gut
+      verstand. In Geschichte bekamen wir wieder viele Texte und mussten dazu Fragen beantworten, welche ich nicht immer
+      richtig beantwortete.
+      Im Fach Mathematik schauten wir uns kurz die Prüfung von letztem Mal an und arbeiteten weiter an Algebra Aufgaben.
+      Ich war immer gut dabei
+      und konnte auch sehen, was mein Fehler war, wenn ich überhaupt einen machte.
+      <hr>
+      <strong>ZLI, Mittwoch, 27. September 2023</strong><br>
+      Am Anfang hatten wir noch kurz einen kleinen Input zu dem Taschenrechner und kurz danach, wurde uns gezeigt, was
+      wir heute und in den
+      nächsten Tagen machen werden. Ich verstand die Grundprinzipe aller 4 Themen und entschied mich dann das Thema
+      Regulärer Ausdrücke etwas
+      genauer anzuschauen. Zusammen im Team lösten wir dann Aufgaben und erstellten auch noch eine Powerpoint zu diesem
+      Thema. Wir hatten am
+      Anfang noch Schwierigkeiten mit dem Lösen der Aufgaben, aber nach einer Weile verstanden wir das Thema.
+      <hr>
+      <strong>ZLI, Donnerstag, 28. September 2023</strong><br>
+      Heute präsentierte jedes Team ihre Themen. Das Thema Typenfunktionen wurde als erstes vorgestellt. Die Aufgaben zu
+      diesem Thema waren manchmal
+      ein bisschen kompliziert und schwer. Aber ich verstand das meiste. Als Nächstes wurde das Thema Funktionen
+      vorgestellt. Dieses Thema verstand
+      ich sehr gut und konnte die Aufgaben auch sehr gut lösen. Dateisysteme wurde als nächstes vorgestellt. Dieses
+      Thema verstand dich nicht so ganz
+      und konnte auch nicht alle Aufgaben erfolgreich ohne Hilfe lösen.
+      <hr>
+      <strong>ZLI, Freitag, 29. September 2023</strong><br>
+      Wir konnten den ganzen Tag lang, an unserem eigenen Projekt arbeiten. Ich erstellte ein Programm, bei dem man
+      zuerst eine E-Mail eingeben musste.
+      Wenn die E-Mail nicht mit @edu.tbz.ch endete, wurde das Programm geschlossen. Wenn nicht, dann konnte man ein Fach
+      auswählen und dort 5 Noten eingeben,
+      von welchen der Durchschnitt und der gerundete Durchschnitt berechnet wurde. Ich bin stolz auf mich, da ich fast
+      alles alleine gemacht habe, mit kleiner
+      Hilfe von Frank. Ich fand es manchmal aber ein bisschen schwer die richtige Lösung zu finden, aber konnte für fast
+      alles doch irgendwann die richtige Lösung finden.
+      <hr>
+      <!-- Tagesreflexionen Ende -->
+
+      <!-- Leistungen Start -->
+      <h2>Leistungen</h2>
+      <i>Mit diesen Leistungen bin ich …</i><br><br>
+      <i>… (sehr) zufrieden:</i>
+      <hr>
+      <strong>ZLI:</strong>
+      Ich konnte viel selber erarbeiten und auch neues lernen, welches ich auch anwenden konnte.
+      <hr>
+      <strong>TBZ:</strong> 
+      Ich und mein Partner sind sehr weit mit allem gekommen und konnten viel erledigen.
+      <hr>
+      <strong>BMZ:</strong>
+      Ich habe in beiden Prüfungen ein gutes Gefühl, da ich aber auch viel gelernt habe.
+      <hr>
+      <i>… (eher) unzufrieden:</i>
+      <hr>
+      <strong>ZLI:</strong> 
+      Ich habe das Thema Dateisysteme nicht so gut verstanden, konnte aber trotzdem die meisten Aufgaben zu diesem Thema
+      lösen.
+      <hr>
+      <strong>TBZ:</strong>
+      Bei der Prüfung im Modul 162 denke ich, dass ich, wie gesagt, eine nicht so gute Prüfung geschrieben habe.
+      <hr>
+      <strong>BMZ:</strong> 
+      Ich in Geschichte nicht alle Textabschnitte verstanden habe und die Fragen deshalb auch nicht ganz richtig
+      beantworten konnte.
+      <hr>
+      <!-- Leistungen Ende -->
+
+      <!-- Ziele Start -->
+      <h2>Ziele</h2>
+      <i>Diese Ziele nehme ich mir für die kommende Woche vor!</i>
+      <hr>
+      <strong>ZLI:</strong> <br>
+      Ich möchte wieder so viel selber lösen können, ohne Hilfsmittel oder andere Leute fragen.
+      <hr>
+      <strong>TBZ:</strong> <br>
+      Ich hoffe, das wir wieder so viel programmieren können und auch bei den anderen Sachen wieder viel erledigen
+      können.
+      <hr>
+      <strong>BMZ:</strong> <br>
+      Ich möchte den Geschichtsauftrag schön gestalten und den Text ausführlich schreiben.
+      <!-- Ziele Ende -->
+
+      <!-- Bemerkungen Start -->
+      <h2>Bemerkungen</h2>
+      <i></i>
+      <hr>
+      Ich fand es sehr toll, dass wir uns zuerst selber über die Themen informieren mussten und es dann, den anderen präsentieren konnten. Es war eine gute Abwechsulung.
+      <hr>
+      <!-- Bemerkungen Ende -->
+
+      <!-- Stimmungen Start !!! Bitte entsprechender Radiobutton auf «checked="checked"» setzten !!! -->
+      <h2>Stimmungslage</h2>
+      <hr>
+      <img src="images/icon_happy.png" style="width: 30px; height: 30px; vertical-align: -20px;">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage" checked="checked">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+      <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+      <img src="images/icon_sad.png" style="width: 30px; height: 30px; vertical-align: -20px;">
+      <hr>
+      <!-- Stimmungen Ende -->
+
+    </section>
+    <!-- - - - - - - - - - - - Zweite Spalte Ende - - - - - - - - - - - -->
+  </main>
+  <!-- - - - - - - - - - - - Inhalt Ende - - - - - - - - - - - -->
+
+
+  <!-- - - - - - - - - - - - Fusszeile Start - - - - - - - - - - - -->
+  <footer class="fade-in-up">
+    <strong>Wochenbericht KW39 2023</strong><br>
+    Colin Piguet<br>
+    Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+  </footer>
+  <!-- - - - - - - - - - - - Fusszeile Ende - - - - - - - - - - - -->
+
+  <script src="js/fadein.js"></script>
+  <script src="js/prism.js"></script>
+</body>
+
+</html>

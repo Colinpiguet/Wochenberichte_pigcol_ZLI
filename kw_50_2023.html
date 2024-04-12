@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wochenbericht KW50 2023, Colin Piguet, Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/prism.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+    <meta name="msapplication-TileImage" content="favicon.png">
+</head>
+
+<body>
+
+    <!-- - - - - - - - - - - - Kopfzeile Start - - - - - - - - - - - -->
+    <header class="fade-in-up">
+
+        <!-- Logo Start -->
+        <a href="index.html">
+            <div class="logo">
+                <img src="images/Piquet_Colin_quadrat.jpg">
+            </div>
+        </a>
+        <!-- Logo Ende -->
+
+        <!-- Text Start -->
+        <div class="titel">
+            <h1>Wochenbericht KW50 2023</h1>
+            Colin Piguet<br>
+            Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+        </div>
+        <!-- Text Ende -->
+
+        <!-- Navigation Start -->
+        <nav>
+            <div class="arrow"><a href="kw_49_2023.html" title="Back"><img src="images/arrow_back.png"></a></div>
+            <div class="overview"><a href="index.html" title="Overview"><img src="images/hamburger.png"></a></div>
+            <div class="arrow"><a href="kw_51_2023.html" title="Next"><img src="images/arrow_next.png"></a></div>
+        </nav>
+        <!-- Navigation Ende -->
+
+    </header>
+    <!-- - - - - - - - - - - - Kopfzeile Ende - - - - - - - - - - - -->
+
+    <!-- - - - - - - - - - - - Inhalt Start - - - - - - - - - - - -->
+    <main>
+        <!-- - - - - - - - - - - - Erste Spalte Start - - - - - - - - - - - -->
+        <section class="fade-in-up">
+
+            <!-- Beitrag Wochenbericht Start -->
+            <article class="fade-in-up">
+                <h2>Endpunkte</h2>
+                <img src="images/Endpunkte.png">
+                <legend>Beispiel wie man einen Endpunkt macht
+                </legend>
+                <h4>In Node.js beziehen sich "Endpunkte" normalerweise auf die verschiedenen URLs oder Pfade in einer
+                    Webanwendung oder einem API-Service, die auf HTTP-Anfragen reagieren.</h4>
+                <h3>RESTful Design:</h3>
+                <p>REST (Representational State Transfer) ist ein gängiges Paradigma für die Gestaltung von APIs und
+                    Webanwendungen. RESTful Endpunkte sollten ressourcenorientiert sein und durch klare und konsistente
+                    URLs repräsentiert werden.</p>
+
+                <h3>Middleware-Konzept:</h3>
+                <p>In Node.js, insbesondere in Frameworks wie Express, wird häufig das Middleware-Konzept verwendet.
+                    Middleware sind Funktionen, die vor, nach oder während der Verarbeitung von Anfragen ausgeführt
+                    werden. Dies ermöglicht die Durchführung von Aufgaben wie Authentifizierung, Protokollierung oder
+                    Validierung, bevor die Anfrage den eigentlichen Endpunkt erreicht.</p>
+
+                <h3>Express Router:</h3>
+                <p>Der Einsatz von Express Routers hilft bei der Strukturierung von Endpunkten in modulare Einheiten.
+                    Dies verbessert die Lesbarkeit und Wartbarkeit von Code, insbesondere in größeren Anwendungen.</p>
+
+                <h3>Parameter und Query-Strings:</h3>
+                <p>Endpunkte können Parameter in der URL enthalten, die spezifische Ressourcen identifizieren.
+                    Query-Strings werden verwendet, um optionale Parameter anzugeben. Beide ermöglichen die Anpassung
+                    der Anfragen an bestimmte Anforderungen.</p>
+
+                <h3>HTTP-Methoden:</h3>
+                <p>HTTP-Methoden wie GET, POST, PUT und DELETE werden verwendet, um die beabsichtigte Aktion auf einem
+                    bestimmten Endpunkt zu kennzeichnen. Dies folgt dem Prinzip von RESTful APIs und ermöglicht eine
+                    klare Definition von CRUD-Operationen (Create, Read, Update, Delete).</p>
+
+                <h3>Statuscodes:</h3>
+                <p>Die Rückgabe von geeigneten HTTP-Statuscodes ist wichtig, um den Erfolg oder Misserfolg einer Anfrage
+                    zu signalisieren. Zum Beispiel steht der Statuscode 200 für "OK", während 404 auf "Nicht gefunden"
+                    hinweist.</p>
+
+                <h3>Versionierung von Endpunkten:</h3>
+                <p>Bei der Weiterentwicklung von APIs kann es notwendig sein, Versionierung für Endpunkte einzuführen.
+                    Dies stellt sicher, dass ältere Clients weiterhin funktionieren, während neue Funktionen hinzugefügt
+                    oder bestehende verbessert werden.</p>
+
+                <h3>Sicherheit:</h3>
+                <p>Endpunkt-Sicherheit ist entscheidend. Methoden wie HTTPS, Authentifizierung und Autorisierung sollten
+                    implementiert werden, um unerlaubten Zugriff zu verhindern.</p>
+
+                <h3>Dokumentation:</h3>
+                <p>Klare Dokumentation der Endpunkte ist für Entwickler von großer Bedeutung. Dies ermöglicht es ihnen,
+                    die verfügbaren Ressourcen zu verstehen und Anfragen korrekt zu formulieren.</p>
+                <h3>Fazit</h3>
+                <p>Endpunkte sind entscheidende Bestandteile von Webanwendungen und APIs. Durch ressourcenorientiertes
+                    Design, RESTful Prinzipien und den Einsatz von Middleware in Node.js werden klare und sichere
+                    Schnittstellen geschaffen. Die Verwendung von Express Router fördert eine modulare Struktur, während
+                    Parameter und Query-Strings die Anpassung von Anfragen ermöglichen. Die Auswahl geeigneter
+                    HTTP-Methoden und Statuscodes, die Versionierung von Endpunkten sowie klare Dokumentation sind
+                    entscheidend für die effektive Entwicklung und Nutzung von APIs.</p>
+            </article>
+            <!-- Beitrag Wochenbericht Ende -->
+
+        </section>
+        <!-- - - - - - - - - - - - Erste Spalte Ende - - - - - - - - - - - -->
+
+
+        <!--- - - - - - - - - - - Zweite Spalte Start - - - - - - - - - - - -->
+        <section class="fade-in-up">
+
+            <!-- Tagesreflexionen Start -->
+            <h2>Tagesreflexionen</h2>
+            <i></i><br><br>
+            <hr>
+            <strong>TBZ, Montag, 11. Dezember 2023</strong><br />
+            In Java haben wir weiter gearbeitet. Wir haben am Anfang
+            viel gelernt und machten auch gleich die erste Prüfung am Morgen.
+            Und wir haben uns dazu entschieden, die zweite Prüfung auch zu machen.
+            Am Nachmittag haben wir dann in Datenschutzt ein Weiteres Markdown
+            gemacht. Dieses wurde dann auch benotet desshalb haben uns viel Zeit genommen und uns extra viel
+            mühe gegeben.
+            <hr />
+            <strong>BMZ, Dienstag, 12. Dezember 2023</strong><br />
+            Am morgen in Chemie haben wir uns für die Prüfung nächste Woche
+            Vorbereitet. Dann hatten wir gleich zwei Prüfungen, einmal in
+            Französisch und dann in Wirtschaft. In Mathematik machten wir
+            weiter beim Thema und schliessen dies auch gleich ab, da wir nächste Woche einen Test haben.
+            <hr />
+            <strong>ÜK, Mittwoch, 13. Dezember 2023</strong><br />
+            Der erste Tag des ÜKs über Backend. Der Anfang war sehr
+            einfach und ich konnte alle Aufgaben selber lösen. Mit der installation von den nötigen tools, haben wir
+            begonnen
+            und haben dann die Einführung in Node.js bekommen. Ich habe vieles
+            gelert über wie APIs funktionieren und wie man mit Node.js auf sie
+            zugreifen kann. ALlerdings gab es schon sehr schwere Aufagben die ich nicht immer selber lösen konnte.
+            <hr />
+            <strong>ÜK, Donnerstag, 14. Dezember 2023</strong><br />
+            Wir haben wieder vieles gelernt über Express.js und
+            andere tools für das Backend. Wir haben mit einer Begleitpräsentation in
+            welcher alle Aufträge und Theorieeinträge waren, gelernt und die Aufgaben
+            gelöst. Ich fand einige Aufgaben einfach, aber einige auch sehr schwer und konnte sie nicht selbstständig
+            lösen.
+            <hr />
+            <strong>ÜK, Freitag, 15. Dezember 2023</strong><br />
+            Am dritten Tag des ÜK hatten wir die Theoretische Prüfung. Wir
+            haben zuerst etwas die sachen repetiert, dann haben wir die Prüfung
+            gemacht. Sie lief sehr gut, ich hatte fast alles richtig. Ich musste aber einige male auch raten, und hatte
+            auch glückt das diese auch richtig waren. Trotzdem bin ich stolz das ich so eine gute Note habe.
+            <hr>
+            <!-- Tagesreflexionen Ende -->
+
+            <!-- Leistungen Start -->
+            <h2>Leistungen</h2>
+            <i>Mit diesen Leistungen bin ich …</i><br><br>
+            <i>… (sehr) zufrieden:</i>
+            <hr>
+            <strong>ZLI:</strong> Ich verstand die Aufgaben am Anfang sehr gut.
+            <hr>
+            <strong>TBZ:</strong> Ich und und mein Partner konnten wieder im Modul 319 unsere 2. Aufgabe lösen.
+            <hr>
+            <strong>BMZ:</strong> Ich habe ein sehr gutes gefühl in der Französisch Prüfung.
+            <hr>
+            <i>… (eher) unzufrieden:</i>
+            <hr>
+            <strong>ZLI:</strong> Ich habe manche aufgaben sehr schwer im ÜK gefunden.
+            <hr>
+            <strong>TBZ:</strong> Das Thema für die nächste Prüfung im Modul verstand ich nicht so gut.
+            <hr>
+            <strong>BMZ:</strong> In der Wirtschafts Prüfung war ich mir unssicher.
+            <hr>
+            <!-- Leistungen Ende -->
+
+            <!-- Ziele Start -->
+            <h2>Ziele</h2>
+            <i>Diese Ziele nehme ich mir für die kommende Woche vor!</i>
+            <hr>
+            <strong>ZLI:</strong> In der praktischen Prüfung, ein gutes Programm zu machen.<br>
+            <hr>
+            <strong>TBZ:</strong> Mehrere Prüfungen noch im Modul 319 machen.<br>
+            <hr>
+            <strong>BMZ:</strong> Genügend für die Chemie Prüfung zu lernen.<br>
+            <!-- Ziele Ende -->
+
+            <!-- Bemerkungen Start -->
+            <h2>Bemerkungen</h2>
+            <i></i>
+            <hr>
+            Keine Bemerkungen.
+            <hr>
+            <!-- Bemerkungen Ende -->
+
+            <!-- Stimmungen Start !!! Bitte entsprechender Radiobutton auf «checked="checked"» setzten !!! -->
+            <h2>Stimmungslage</h2>
+            <hr>
+            <img src="images/icon_happy.png"
+                style="width: 30px; height: 30px; vertical-align: -20px;">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage" checked="checked">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+            <img src="images/icon_sad.png" style="width: 30px; height: 30px; vertical-align: -20px;">
+            <hr>
+            <!-- Stimmungen Ende -->
+
+        </section>
+        <!-- - - - - - - - - - - - Zweite Spalte Ende - - - - - - - - - - - -->
+    </main>
+    <!-- - - - - - - - - - - - Inhalt Ende - - - - - - - - - - - -->
+
+
+    <!-- - - - - - - - - - - - Fusszeile Start - - - - - - - - - - - -->
+    <footer class="fade-in-up">
+        <strong>Wochenbericht KW50 2023</strong><br>
+        Colin Piguet<br>
+        Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+    </footer>
+    <!-- - - - - - - - - - - - Fusszeile Ende - - - - - - - - - - - -->
+
+    <script src="js/fadein.js"></script>
+    <script src="js/prism.js"></script>
+</body>
+
+</html>
