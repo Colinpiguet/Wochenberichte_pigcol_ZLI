@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wochenbericht KW15 2024, Colin Piguet, Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/prism.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+    <meta name="msapplication-TileImage" content="favicon.png">
+</head>
+
+<body>
+
+    <!-- - - - - - - - - - - - Kopfzeile Start - - - - - - - - - - - -->
+    <header class="fade-in-up">
+
+        <!-- Logo Start -->
+        <a href="index.html">
+            <div class="logo">
+                <img src="images/Piquet_Colin_quadrat.jpg">
+            </div>
+        </a>
+        <!-- Logo Ende -->
+
+        <!-- Text Start -->
+        <div class="titel">
+            <h1>Wochenbericht KW15 2024</h1>
+            Colin Piguet<br>
+            Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+        </div>
+        <!-- Text Ende -->
+
+        <!-- Navigation Start -->
+        <nav>
+            <div class="arrow"><a href="kw_14_2024.html" title="Back"><img src="images/arrow_back.png"></a></div>
+            <div class="overview"><a href="index.html" title="Overview"><img src="images/hamburger.png"></a></div>
+            <div class="arrow"><a href="index.html" title="Next"><img src="images/arrow_next.png"></a></div>
+        </nav>
+        <!-- Navigation Ende -->
+
+    </header>
+    <!-- - - - - - - - - - - - Kopfzeile Ende - - - - - - - - - - - -->
+
+    <!-- - - - - - - - - - - - Inhalt Start - - - - - - - - - - - -->
+    <main>
+        <!-- - - - - - - - - - - - Erste Spalte Start - - - - - - - - - - - -->
+        <section class="fade-in-up">
+
+            <!-- Beitrag Wochenbericht Start -->
+            <article class="fade-in-up">
+                <h2>DML</h2>
+                <img src="images/dml.png">
+                <legend>
+                </legend>
+                <h4>DML-Befehle in SQL werden verwendet, um Daten in einer Datenbank zu manipulieren. Sie ermöglichen
+                    das Einfügen, Abfragen, Aktualisieren und Löschen von Daten in Tabellen. DML-Befehle sind
+                    entscheidend für die Interaktion mit einer Datenbank und die Durchführung von Datenänderungen gemäß
+                    den Anforderungen einer Anwendung.</h4>
+                <h3>INSERT</h3>
+                <p>INSERT-Befehle werden verwendet, um neue Datensätze in eine Tabelle einzufügen.</p>
+                <ul>
+                    <li>INSERT INTO Kunden (Name, Email) VALUES ('Max Mustermann', 'max@example.com'): Fügt einen neuen
+                        Kunden in die Tabelle "Kunden" ein.</li>
+                    <li>INSERT INTO Bestellungen (KundenID, ProduktID, Menge) VALUES (123, 456, 2): Fügt eine neue
+                        Bestellung mit den angegebenen Werten ein.</li>
+                </ul>
+
+                <h3>SELECT</h3>
+                <p>SELECT-Befehle werden verwendet, um Daten aus einer oder mehreren Tabellen abzurufen.</p>
+                <ul>
+                    <li>SELECT * FROM Produkte: Ruft alle Spalten und Datensätze aus der Tabelle "Produkte" ab.</li>
+                    <li>SELECT Name, Preis FROM Produkte WHERE Kategorie = 'Elektronik': Ruft den Namen und den Preis
+                        aller elektronischen Produkte ab.</li>
+                </ul>
+
+                <h3>UPDATE</h3>
+                <p>UPDATE-Befehle werden verwendet, um vorhandene Datensätze in einer Tabelle zu aktualisieren.</p>
+                <ul>
+                    <li>UPDATE Kunden SET Status = 'Premium' WHERE Punkte > 1000: Aktualisiert den Status aller Kunden,
+                        die mehr als 1000 Punkte haben.</li>
+                    <li>UPDATE Bestellungen SET Status = 'Versandt' WHERE Datum '2024-01-01' : Aktualisiert den Status
+                        aller Bestellungen, die vor dem 1. Januar 2024 aufgegeben wurden.</li>
+                </ul>
+
+                <h3>DELETE</h3>
+                <p>DELETE-Befehle werden verwendet, um Datensätze aus einer Tabelle zu löschen.</p>
+                <ul>
+                    <li>DELETE FROM Kunden WHERE LetzterEinkauf '2023-01-01' : Löscht alle Kunden, die seit dem 1.
+                        Januar 2023 keinen Einkauf getätigt haben.</li>
+                    <li>DELETE FROM Bestellungen WHERE Status = 'Storniert': Löscht alle stornierten Bestellungen aus
+                        der Tabelle "Bestellungen".</li>
+                </ul>
+                <h3>Fazit</h3>
+                <p>DML-Befehle in SQL sind essenziell für die Datenmanipulation in einer Datenbank. Sie ermöglichen das
+                    Einfügen, Abfragen, Aktualisieren und Löschen von Daten in Tabellen. Durch ihre einfache Syntax und
+                    leistungsstarken Funktionen sind sie unverzichtbar für die Entwicklung und Wartung von Anwendungen.
+                    Mit DML-Befehlen können Entwickler effizient auf Daten zugreifen und diese verändern, um die
+                    Anforderungen ihrer Anwendungen zu erfüllen.</p>
+            </article>
+            <!-- Beitrag Wochenbericht Ende -->
+
+        </section>
+        <!-- - - - - - - - - - - - Erste Spalte Ende - - - - - - - - - - - -->
+
+
+        <!--- - - - - - - - - - - Zweite Spalte Start - - - - - - - - - - - -->
+        <section class="fade-in-up">
+
+            <!-- Tagesreflexionen Start -->
+            <h2>Tagesreflexionen</h2>
+            <i>Was ist mir gut gelungen? Wo hatte ich Probleme? Was habe ich heute gelernt? Was würde ich anders machen?
+                Was
+                würde ich wieder so machen? Wie habe ich mich gefühlt? Wie haben andere mich erlebt?</i><br><br>
+            <hr>
+            <strong>TBZ, Montag, 08. April 2024</strong><br>
+            Mit dem Projekt im Modul 122 sind ich und mein Teampartner gut weitergekommen. Am Nachmittag im Modul 117
+            sind wir bereits fertig und konnten es erfolgreich abgeben. Jetzt müssen wir uns nur noch auf das Projekt im
+            Modul 122 konzentrieren.
+            <hr>
+            <strong>BMZ, Dienstag, 09. April 2024</strong><br>
+            Das Chemiethema verstand ich nicht so gut und konnte manche Aufgaben nicht lösen. In Französisch hatte ich
+            eine Präsentation, welche gut lief. Am Nachmittag hatte ich keine Probleme mit Wirtschaft, Geschichte oder
+            Mathematik. Ich konnte in allen Fächer das meiste korrekt lösen.
+            <hr>
+            <strong>ZLI, Mittwoch, 10. April 2024</strong><br>
+            An diesem Tag war der zweite letzte ÜK Tag. Ich konnte die meisten Aufgaben korrekt und alleine lösen. Wir
+            schrieben auch noch eine Prüfung, bei welcher ich ein gutes Gefühl habe.
+            <hr>
+            <strong>ZLI, Donnerstag, 11. April 2024</strong><br>
+            Es war der letzte Tag des ÜK. Ich fühlte mich bereit für die ÜK Prüfung, da ich fast alle Aufgaben richtig
+            lösen konnte und auch die alle Themen gut verstand. Schlussendlich lief die Prüfung gut, jedoch nicht
+            perfekt.
+            <hr>
+            <strong>ZLI, Freitag, 12. April 2024</strong><br>
+            Wir konnten an diesem Tag weiter an unserer Android-App arbeiten. Ich musste leider zweimal zum Arzt und
+            konnte deshalb nicht so viel weiter arbeiten, konnte aber trotzdem zwei Funktionen hinzufügen. Es hat
+            manchmal nicht alles funktioniert und ich musste viele Fehler beheben.
+            <hr>
+            <!-- Tagesreflexionen Ende -->
+
+            <!-- Leistungen Start -->
+            <h2>Leistungen</h2>
+            <i>Mit diesen Leistungen bin ich …</i><br><br>
+            <i>… (sehr) zufrieden:</i>
+            <hr>
+            <strong>ZLI:</strong> Ich verstehe alle Themen sehr gut im ÜK.
+            <hr>
+            <strong>TBZ:</strong> Wir sind bereits fertig mit dem Projekt im Modul 117.
+            <hr>
+            <strong>BMZ:</strong> Ich bin zufrieden mit meiner Franzpräsentation.
+            <hr>
+            <i>… (eher) unzufrieden:</i>
+            <hr>
+            <strong>ZLI:</strong> Ich konnte nicht viel weiter arbeiten mit der Android-App.
+            <hr>
+            <strong>TBZ:</strong> Es gibt nichts schlechtes diese Woche.
+            <hr>
+            <strong>BMZ:</strong> Das Chemiethema verstand nicht so gut.
+            <hr>
+            <!-- Leistungen Ende -->
+
+            <!-- Ziele Start -->
+            <h2>Ziele</h2>
+            <i>Diese Ziele nehme ich mir für die kommende Woche vor!</i>
+            <hr>
+            <strong>ZLI:</strong> Meine Wasserflasch mitnehmen, da ich diese oft vergesse.<br>
+            <hr>
+            <strong>TBZ:</strong> Mit dem zweiten Projekt auch fertig werden.<br>
+            <hr>
+            <strong>BMZ:</strong> Genügend für die Matheprüfung lernen.<br>
+            <!-- Ziele Ende -->
+
+            <!-- Bemerkungen Start -->
+            <h2>Bemerkungen</h2>
+            <i>Ergänzungen / Dies hat mich diese Woche besonders geärgert. / Dies hat mich besonders gefreut. / Dies
+                wollte
+                ich noch sagen. / Etc.</i>
+            <hr>
+            Bemerkung / Diese Woche habe ich keine Bemerkungen.
+            <hr>
+            <!-- Bemerkungen Ende -->
+
+            <!-- Stimmungen Start !!! Bitte entsprechender Radiobutton auf «checked="checked"» setzten !!! -->
+            <h2>Stimmungslage</h2>
+            <hr>
+            <img src="images/icon_happy.png"
+                style="width: 30px; height: 30px; vertical-align: -20px;">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage" checked="checked">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="stimmungslage">&nbsp;&nbsp;&nbsp;
+            <img src="images/icon_sad.png" style="width: 30px; height: 30px; vertical-align: -20px;">
+            <hr>
+            <!-- Stimmungen Ende -->
+
+        </section>
+        <!-- - - - - - - - - - - - Zweite Spalte Ende - - - - - - - - - - - -->
+    </main>
+    <!-- - - - - - - - - - - - Inhalt Ende - - - - - - - - - - - -->
+
+
+    <!-- - - - - - - - - - - - Fusszeile Start - - - - - - - - - - - -->
+    <footer class="fade-in-up">
+        <strong>Wochenbericht KW15 2024</strong><br>
+        Colin Piguet<br>
+        Lernender Informatiker Fachrichtung Applikationsentwicklung EFZ
+    </footer>
+    <!-- - - - - - - - - - - - Fusszeile Ende - - - - - - - - - - - -->
+
+    <script src="js/fadein.js"></script>
+    <script src="js/prism.js"></script>
+</body>
+
+</html>
