@@ -38,7 +38,7 @@
 
     <!-- Navigation Start -->
     <nav>
-      <div class="arrow"><a href="kw_35_2023.html" title="Back"><img src="images/arrow_back.png"></a></div>
+      <div class="arrow"><a href="kw_20_2024.html" title="Back"><img src="images/arrow_back.png"></a></div>
       <div class="overview"><a href="index.html" title="Overview"><img src="images/hamburger.png"></a></div>
       <div class="arrow"><a href="index.html" title="Next"><img src="images/arrow_next.png"></a></div>
     </nav>
@@ -92,42 +92,6 @@
         <p>Ein <a href="https://www.google.com/search?client=firefox-b-d&q=fazit" target="_blank">Fazit</a> ist eine
           wertende Zusammenfassung, in welchem die Ergebnisse und Erkenntnisse beschrieben und daraus Schlussfolgerungen
           gezogen werden. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat.</p>
-      </article>
-      <!-- Beitrag Wochenbericht Ende -->
-
-      <!-- Beitrag Wochenbericht Start -->
-      <article class="fade-in-up">
-        <h2>Aussagekräftiger Haupttitel zweites Wochenthema Lerndokumentation</h2>
-        <img src="images/maquette.jpg">
-        <legend>Die Bildlegende deklariert/beschreibt den Bildinhalt und enthält die Bildquelle und Urheberschaft.
-        </legend>
-        <h4>Zusammenfassende Einleitung in das dokumentierte Wochenthema mittels zwei bis drei Sätzen. Duis autem vel
-          eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla
-          facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue
-          duis dolore te feugait nulla facilisi.</h4>
-        <h3>Untertitel</h3>
-        <p>Ein Absatz besteht aus einem oder mehreren Sätzen eines fortlaufenden Textes. Der im Absatz enthaltene Text
-          hat meist einen eigenen Sinnzusammenhang und beschreibt somit ein eigenes kleines Thema. At vero eos et
-          accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum
-          dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor
-          invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo
-          dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.</p>
-        <h3>Untertitel</h3>
-        <p>Ein Absatz besteht aus einem oder mehreren Sätzen eines fortlaufenden Textes. Der im Absatz enthaltene Text
-          hat meist einen eigenen Sinnzusammenhang und beschreibt somit ein eigenes kleines Thema. Duis autem vel eum
-          iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla
-          facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue
-          duis dolore te feugait nulla facilisi.</p>
-        <ul>
-          <li>Aufzählung duis autem vel eum
-          <li>Iriure dolor in hendrerit</li>
-          <li>In vulputate velit esse molestie</li>
-          <li>Consequat vel dolor</li>
-        </ul>
-        <h3>Fazit</h3>
-        <p>Ein Fazit ist eine wertende Zusammenfassung, in welchem die Ergebnisse und Erkenntnisse beschrieben und
-          daraus Schlussfolgerungen gezogen werden. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse
-          molestie consequat.</p>
       </article>
       <!-- Beitrag Wochenbericht Ende -->
 
